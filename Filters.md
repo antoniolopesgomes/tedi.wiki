@@ -1,4 +1,3 @@
-Filters
 ```typescript
 import {Filter} from 'tedi/core';  
 ```
