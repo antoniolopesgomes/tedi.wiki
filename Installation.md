@@ -7,10 +7,10 @@ $ mkdir tedi-test
 $ npm init
 `    
 ###Install and initialize typings  
-`
+```bash
 $ npm i typings -g
 $ typings init
-`    
+```    
 ###Install typescript  
 `    
 $ npm i typescript --save-dev
