@@ -1,30 +1,31 @@
-Create a project folder  
+###Create a project folder  
 `
 $ mkdir tedi-test
 `    
-Initialize npm  
+###Initialize npm  
 `
 $ npm init
 `    
-Install and initialize typings 
+###Install and initialize typings  
 `
 $ npm i typings -g
 $ typings init
 `    
-Install typescript  
+###Install typescript  
 `    
 $ npm i typescript --save-dev
 `    
-Install tedi  
+###Install tedi  
 `
 $ npm i tedi --save
 `    
-Download node and express typings (This will be used to compile your typescript code)    
-`
+###Download node and express typings  
+This will be used to compile your typescript code  
+```bash
 #node
 $ typings install dt~node --global --save
 #express
 $ typings install dt~express dt~serve-static dt~express-serve-static-core --global --save
-`
+```
 
 And you're done. You can follow to the new section: Quick Start
