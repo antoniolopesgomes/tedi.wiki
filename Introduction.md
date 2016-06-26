@@ -8,6 +8,8 @@ express is a great web framework that is already well established in the communi
 [Express](http://expressjs.com/)
 
 ##Dependency injection  
-[wikipedia] dependency injection is a software pattern that implements inversion of control for resolving dependencies. 
+[wikipedia] dependency injection is a software pattern that implements inversion of control for resolving dependencies.
+
+
 This is a great way to increase modularity and testability right from the start, as **tedi** forces this pattern to be used. **tedi** uses [inversify.io](http://inversify.io/) as the DI engine. It is a great framework that is actively maintained and I'll be glad to incorporate new functionalities that may arise with new releases.  
 [Inversify.io](http://inversify.io/)
