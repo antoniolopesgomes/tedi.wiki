@@ -17,4 +17,4 @@ This is a great way to increase modularity and testability right from the start,
 [Inversify.io](http://inversify.io/)  
 
 ---
-Next section: [Installation](https://github.com/antoniolopesgomes/tedi/wiki/2.-Installation)
+Next section: [Installation](https://github.com/antoniolopesgomes/tedi/wiki/1.-Installation)
